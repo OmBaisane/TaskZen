@@ -1,109 +1,173 @@
-# ✅ TaskZen
+# TaskZen
 
-A modern task management application built with React, TypeScript, and Tailwind CSS featuring CRUD operations, filtering, local storage persistence, and a responsive user interface.
+<p align="center">
+  <strong>PLAN. ORGANIZE. ACCOMPLISH.</strong>
+</p>
+
+<p align="center">
+  A modern task management application built to organize daily tasks through a simple and responsive interface.
+</p>
+
+<p align="center">
+  <a href="https://task-zen-omega.vercel.app/">Live Demo</a> ·
+  <a href="https://github.com/OmBaisane/TaskZen">GitHub Repository</a>
+</p>
 
 ---
 
-## 🌐 Live Demo
+## Overview
 
-🔗 https://task-zen-omega.vercel.app/
+TaskZen is a task management application built with React and TypeScript.
 
----
+It helps users organize everyday activities through task creation, editing, deletion, completion tracking, and filtering.
+
+The application uses browser Local Storage to persist tasks across page reloads and provides a responsive interface with dark and light themes.
 
 ## ✨ Features
 
-- Create, edit, and delete tasks
-- Mark tasks as completed or pending
-- Filter tasks (All, Pending, Completed)
-- Dark & Light mode
-- Local storage persistence
-- Responsive design
-- Component-based architecture
-- Clean and intuitive UI
+### Task Management
+- Create new tasks.
+- Edit existing tasks.
+- Delete tasks.
+- Mark tasks as completed or pending.
 
----
+### Task Organization
+- Filter tasks by All, Pending, and Completed.
+- Track task completion status.
+- Organize everyday activities.
+
+### User Experience
+- Dark and light mode.
+- Responsive design.
+- Clean and intuitive interface.
+- Reusable component-based architecture.
+
+### Data Persistence
+- Local Storage integration.
+- Persist task data across page reloads.
 
 ## 🛠️ Tech Stack
 
-- React
-- TypeScript
-- Tailwind CSS
-- Local Storage
-- Vercel
+| Layer | Technologies |
+|---|---|
+| UI Library | React |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Data Persistence | Browser Local Storage |
+| Deployment | Vercel |
 
----
-
-## 📂 Folder Structure
+## 📁 Project Structure
 
 ```text
-src/
-├── components/
-├── types/
-├── App.tsx
-├── index.tsx
+TaskZen/
+├── src/
+│   ├── components/
+│   ├── types/
+│   ├── App.tsx
+│   ├── index.tsx
+│   └── ...
 └── ...
 ```
 
----
+## 🚀 Getting Started
 
-## ⚙️ Installation
+### Prerequisites
 
-Clone the repository
+Before running the project locally, make sure you have:
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/OmBaisane/TaskZen.git
 ```
 
-Navigate to the project
+### 2. Navigate into the Project
 
 ```bash
 cd TaskZen
 ```
 
-Install dependencies
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-Run the development server
+### 4. Start the Development Server
 
 ```bash
 npm start
 ```
 
----
+Open the local development URL shown in your terminal.
+
+## ⚙️ Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm start` | Start the development server |
+
+Other available commands should be documented only after checking the project's `package.json`.
+
+## 🏗️ Production Build
+
+Create a production build using the build script configured in `package.json`.
+
+```bash
+npm run build
+```
+
+The generated production output can be deployed using a compatible hosting platform.
+
+## 🌐 Deployment
+
+TaskZen is deployed on **Vercel**.
+
+**Live Website:**  
+https://task-zen-omega.vercel.app/
+
+For deployment:
+
+1. Import the GitHub repository into Vercel.
+2. Configure the project using its existing build settings.
+3. Deploy the application.
+4. Verify task management, filtering, theme switching, and Local Storage persistence on the live website.
 
 ## 📚 Key Learnings
 
-- Built a complete CRUD application using React and TypeScript
-- Improved state management with proper TypeScript typing
-- Implemented local storage persistence
-- Created reusable and modular React components
-- Practiced clean project structure and scalable code organization
+Working on TaskZen provided practical experience with:
 
----
+- Building a CRUD application using React and TypeScript.
+- Managing application state with TypeScript.
+- Implementing Local Storage persistence.
+- Creating reusable and modular React components.
+- Organizing frontend code into a structured project architecture.
+- Building responsive user interfaces.
 
 ## 🔮 Future Improvements
 
-- Drag & Drop task sorting
-- Due dates
-- Categories & tags
-- Search functionality
-- Cloud synchronization
-- User authentication
+Potential enhancements for future versions include:
 
----
+- Drag-and-drop task sorting.
+- Task due dates.
+- Categories and tags.
+- Search functionality.
+- Cloud synchronization.
+- User authentication.
+
+These are potential improvements and are not part of the currently documented feature set.
 
 ## 📫 Contact
 
-- 🌐 Portfolio: https://portfolio-nine-phi-ry8fa70ws1.vercel.app
-- 💻 GitHub: https://github.com/OmBaisane
-- 💼 LinkedIn: https://www.linkedin.com/in/om-baisane
-- 📧 Email: ombaisane29@gmail.com
+- **Portfolio:** https://portfolio-nine-phi-ry8fa70ws1.vercel.app
+- **GitHub:** https://github.com/OmBaisane
+- **LinkedIn:** https://www.linkedin.com/in/om-baisane
+- **Email:** ombaisane29@gmail.com
 
----
+## 📜 License
 
-## 📄 License
-
-This project is licensed under the MIT License.
+This project is licensed under the MIT License. See the `LICENSE` file for details.
